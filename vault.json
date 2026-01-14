@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1766125142729,
+    "label": "gmail",
+    "group": "social",
+    "notes": "personal email account",
+    "created": "2025-12-19T11:49:02.729422",
+    "due": "",
+    "nonce": "HwX6SF336XKcioJw",
+    "ct": "j5fEHvsubUpuLoAc/WTQoBfVgoN5ONeH9LOLiLcZz7Y="
+  },
+  {
+    "id": 1766125705389,
+    "label": "gmail",
+    "group": "banking",
+    "notes": "personal account",
+    "created": "2025-12-19T11:58:25.389539",
+    "due": "2026-01-01",
+    "nonce": "G9rlB9vdh6W1tniG",
+    "ct": "5Nb4nid2EruZ4aD5p/K1LKaSHj9gdwYDcrk/REWUzCM="
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "theme": "ios_dark",
+  "auto_expiry_days": 90,
+  "auto_generate_interval": 5,
+  "auto_generate_enabled": false,
+  "hide_lookalikes": true
+}
